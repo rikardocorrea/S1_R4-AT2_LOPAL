@@ -4,23 +4,25 @@
         <attribute name="name" value="Flow_Inicial"/>
         <attribute name="authors" value="Instrutor"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 10:28:22 "/>
+        <attribute name="saved" value="2026-04-13 11:28:02 "/>
         <attribute name="created" value="SW5zdHJ1dG9yO0VDRlA1MTJOMTI2Mjg1MTsyMDI2LTA0LTEzOyIwOToyNToyMiAiOzMwNTY="/>
-        <attribute name="edited" value="SW5zdHJ1dG9yO0VDRlA1MTJOMTI2Mjg1MTsyMDI2LTA0LTEzOyIxMDoyODoyMiAiOzI7MzE2MA=="/>
+        <attribute name="edited" value="SW5zdHJ1dG9yO0VDRlA1MTJOMTI2Mjg1MTsyMDI2LTA0LTEzOyIxMToyODowMiAiOzM7MzE2MA=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <output expression="&quot;Exerc&#237;cios da atividade S1_R4-AT2_LOPAL...&quot;" newline="True"/>
-            <declare name="numero" type="Integer" array="False" size=""/>
-            <output expression="&quot;Informe um n&#250;mero: &quot;" newline="True"/>
-            <input variable="numero"/>
-            <if expression="numero % 2 == 0">
+            <declare name="preco, precoComDesconto, desconto" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe o valor da compra: &quot;" newline="True"/>
+            <input variable="preco"/>
+            <if expression="preco &gt;= 150">
                 <then>
-                    <output expression="numero &amp; &quot; &#233; par !&quot;" newline="True"/>
+                    <assign variable="precoComDesconto" expression="preco - preco * 0.02"/>
+                    <output expression="&quot;Pre&#231;o com desconto = &quot; &amp; precoComDesconto" newline="True"/>
                 </then>
                 <else>
-                    <output expression="numero &amp; &quot; &#233; &#237;mpar !&quot;" newline="True"/>
+                    <assign variable="desconto" expression="preco * 0.02"/>
+                    <output expression="&quot;Desconto = &quot; &amp; desconto" newline="True"/>
                 </else>
             </if>
         </body>

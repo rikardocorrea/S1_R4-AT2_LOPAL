@@ -1,10 +1,16 @@
 alert("Exercícios - S1_R4-AT2_LOPAL")
-let numero = Number(prompt("Digite um número: "))
-if (numero % 2 == 0)
+let desconto;
+let preco;
+let valorComDesconto
+
+preco = Number(prompt("Digite o valor: "))
+if (preco >= 150)
 {
-    alert(numero + " é par !")
+    valorComDesconto = preco - preco * 0.02
+    alert("Preço com desconto é: " + valorComDesconto)
 }
 else
 {
-    alert(numero +  " é ímpar !")
+    desconto = preco * 0.02
+    alert("Desconto = " + desconto)
 }
